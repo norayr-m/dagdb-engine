@@ -5,6 +5,12 @@ engineering project, no competitive claims.
 
 ---
 
+## 2026-12-06 — presentation material removed
+
+**Removed:** the podcasts and the interview (site/podcast.html, site/podcast-interview.html and their mp3s, the Bio-Twin podcast page and mp3, and the podcast generator), the slide decks and their narration audio (the 24-slide overview, the 26-slide SQL deck, the Bio-Twin deck, 49 narration mp3s), and the dialogue MCP plugin (dagdb/dialogue_mcp.py, Kokoro two-voice TTS, 4 tools). The engine, its tests and its docs are unchanged. The grid and city demos and the liver explorer stay. READMEs no longer link to the removed pages.
+
+---
+
 ## 2026-11-24 — release: upgrading from the September public release (breaking changes)
 
 **Fixed:** a file path given to the daemon could resolve outside the configured data root when it passed through a

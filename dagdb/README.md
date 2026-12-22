@@ -2,7 +2,7 @@
 
 6-bounded ranked DAG database engine. Swift + Metal GPU compute on Apple Silicon.
 
-[→ DagDB Overview (24 slides)](https://norayr-m.github.io/dagdb-engine/site/) | [→ SQL Architecture (26 slides)](https://norayr-m.github.io/dagdb-engine/site/sql-architecture.html) | [→ **Bio-Twin Deck (12 slides)**](https://norayr-m.github.io/dagdb-engine/dagdb/docs/biotwin-slides.html) | [→ Interview Podcast (8 min)](https://norayr-m.github.io/dagdb-engine/site/podcast-interview.html) | [→ Full Podcast (30 min)](https://norayr-m.github.io/dagdb-engine/site/podcast.html) | [→ **Bio-Twin Podcast (6 min)**](https://norayr-m.github.io/dagdb-engine/dagdb/docs/biotwin-podcast.html) | [→ Grid Demo](https://norayr-m.github.io/dagdb-engine/site/grid-demo.html) | [→ City Demo](https://norayr-m.github.io/dagdb-engine/site/citydrt.html) | [→ **Live Explorer**](https://norayr-m.github.io/dagdb-engine/dagdb/examples/liver/explorer.html)
+[→ Grid Demo](https://norayr-m.github.io/dagdb-engine/site/grid-demo.html) | [→ City Demo](https://norayr-m.github.io/dagdb-engine/site/citydrt.html) | [→ **Live Explorer**](https://norayr-m.github.io/dagdb-engine/dagdb/examples/liver/explorer.html)
 
 ## What It Does
 
@@ -14,11 +14,7 @@ Every node connects to at most **6 directed edges**. Each node has a programmabl
 
 > Everything below runs on a single Apple M5 Max laptop. No controlled benchmark, no peer review. All numbers reproducible from the repo.
 
-**Resources for this section:**
-
-| | | |
-|--|--|--|
-| 🎞️ [**Bio-Twin Slide Deck**](https://norayr-m.github.io/dagdb-engine/dagdb/docs/biotwin-slides.html) | 🎙️ [**Podcast (6m 20s)**](https://norayr-m.github.io/dagdb-engine/dagdb/docs/biotwin-podcast.html) | 🧪 [**Live Explorer**](https://norayr-m.github.io/dagdb-engine/dagdb/examples/liver/explorer.html) |
+**Resources for this section:** 🧪 [**Live Explorer**](https://norayr-m.github.io/dagdb-engine/dagdb/examples/liver/explorer.html)
 
 ---
 
@@ -86,12 +82,11 @@ The same invariants are checked byte-level on every `LOAD`, *before* the memcpy 
 
 ### Experiment 4 — MCP integration
 
-Four MCP servers bridged through `mcpo` (MCP → OpenAPI) at `http://localhost:8787/`:
+Three MCP servers bridged through `mcpo` (MCP → OpenAPI) at `http://localhost:8787/`:
 
 | Server      | Tools | Purpose                                         |
 |-------------|------:|-------------------------------------------------|
 | **dagdb**   |    17 | daemon status · graph queries · SerDe · VALIDATE |
-| **dialogue**|     4 | Kokoro two-voice TTS (podcast generation)       |
 | **image**   |     3 | FLUX image generation via `mflux`               |
 | **diagram** |     4 | Graphviz-based structural diagrams              |
 

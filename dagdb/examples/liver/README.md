@@ -158,7 +158,7 @@ an input at the top for overriding the MCP URL if you run the bridge on
 a different port or host.
 
 ```bash
-# Bridge all four DagDB MCP servers over HTTP (runs under launchd by default)
+# Bridge all three DagDB MCP servers over HTTP (runs under launchd by default)
 launchctl list | grep dagdb   # should list com.dagdb.mcpo
 
 # Open the explorer in any browser
