@@ -1,5 +1,9 @@
 # DagDB Engine
 
+> **Known faults, December 2026.** This version can lose data, including
+> writes it has already confirmed. Don't keep your only copy of anything in
+> it. A fix is being tested.
+
 6-bounded ranked DAG database engine. Swift + Metal GPU compute on Apple Silicon.
 
 [→ Grid Demo](https://norayr-m.github.io/dagdb-engine/site/grid-demo.html) | [→ City Demo](https://norayr-m.github.io/dagdb-engine/site/citydrt.html) | [→ **Live Explorer**](https://norayr-m.github.io/dagdb-engine/dagdb/examples/liver/explorer.html)

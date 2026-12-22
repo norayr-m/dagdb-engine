@@ -2,6 +2,10 @@
 
 **6-bounded ranked DAG database on Apple Silicon, with a 4-cycle runtime on top.**
 
+> **Known faults, December 2026.** This version can lose data, including
+> writes it has already confirmed. Don't keep your only copy of anything in
+> it. A fix is being tested.
+
 > **Humble disclaimer.** Amateur engineering project. We are not HPC
 > professionals and make no competitive claims. The numbers here come
 > from a single M5 Max laptop, no controlled benchmark, no peer
@@ -352,7 +356,7 @@ Authoritative ledger: `dashboard/features.yaml`. At a glance:
 | A | Atomicity | **pass** | `DagDBSnapshot.save`: tmp + F_FULLFSYNC + `replaceItemAt` + dir fsync. 3 durability tests. |
 | C | Consistency | partial | Rank monotonicity on insert + validator on load. No cross-transaction invariant checking. |
 | I | Isolation | **pass** | Serial accept loop + snapshot-on-read MVCC. Readers get a stable point-in-time view; writers unblocked. |
-| D | Durability | **pass** | F_FULLFSYNC on snapshot body + dir fsync on rename + WAL fsync-before-apply. |
+| D | Durability | **fails in some cases, fix in progress** | F_FULLFSYNC on snapshot body + dir fsync on rename + WAL fsync-before-apply. |
 
 ### Interfaces
 - **CLI** — `dagdb`, `dagdb-cli`, `dagdb-daemon`.
